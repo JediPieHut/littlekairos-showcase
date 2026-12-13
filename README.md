@@ -21,7 +21,7 @@ In **Discover**, load jobs from [Arbeitnow](https://www.arbeitnow.com/) or enter
 
 In **Preferences**, add the experience you want to draw on. Check what the advert asks for against what you have done, edit your draft and set a follow-up date. You send the application yourself.
 
-**Your list stays in this browser profile.** Anyone using the profile can read it. Before changing devices or clearing site data, download a workspace backup. The file is not encrypted. Restore it in an empty workspace. [How browser storage works](https://littlekairos.com/#browser-data)
+**Your list stays in this browser profile.** Anyone using the profile can read it. Before changing devices or clearing site data, download a workspace backup. The file is not encrypted. Restore it in an empty workspace. [How browser storage works](https://littlekairos.com/about#browser-data)
 
 ## How it works
 
