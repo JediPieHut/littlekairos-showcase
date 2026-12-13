@@ -13,7 +13,8 @@ Use a fresh browser profile so the examples stay out of your own list. [Download
 1. Open **Import / export** and select `example-synthetic.json`. Choose **Preview file**, then **Confirm import**. You should see six jobs.
 2. Shortlist **Video Editor** and skip **Video Editor (m/w/d)**. Reload the page to check both decisions.
 3. Import `example-synthetic-2.json` the same way. The update identifies the two listings as one job. You should have five jobs and one decision to make.
-4. Open **Video Editor (m/w/d)**. Choose **Keep shortlisted** or **Keep skipped**, then open **History & linked listings**. Both earlier choices are still there.
+4. Select **Conflicts (1)** to see just the video editing job. Choose **Keep shortlisted** or **Keep skipped**. The full list comes back.
+5. Open **History & linked listings** on that job. Both earlier decisions are still there, along with the one you kept.
 
 ## Use it for your own search
 
