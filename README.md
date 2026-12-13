@@ -1,8 +1,10 @@
-# little kairos
+# Little Kairos
 
-![little kairos with a preview of its morning review queue.](assets/cover.jpg)
+![Little Kairos with a preview of its morning review queue.](assets/cover.jpg)
 
-I built little kairos around a simple job-search habit. I wanted a short list I could read in the morning, with a clear reason each role was there and a draft I could make my own.
+I built Little Kairos around a simple job-search habit. I wanted a short list I could read in the morning, with a clear reason each role was there and a draft I could make my own.
+
+This is a walkthrough of the web prototype. The examples below use fictional roles. The app itself requires a login.
 
 ## From a job listing to a decision
 
@@ -19,6 +21,6 @@ This preview comes from the project’s own landing page and uses illustrative r
 
 ## How it was built
 
-The app uses Next.js for the review screens, Supabase for profiles and application documents, and Trigger.dev for scheduled collection and drafting. I kept scoring separate from drafting so a match can be explained before any application is written.
+I kept scoring separate from drafting. That way, I can see why a job made the shortlist before asking for a letter. The prototype uses Next.js for the review screens, Supabase for profiles and application documents, and Trigger.dev for scheduled collection and drafting.
 
-[Visit little kairos](https://littlekairos.com) · [See the landing-page preview](assets/home.png) · [GitHub portfolio](https://github.com/brookewhatnall)
+[Visit Little Kairos](https://littlekairos.com) · [See the landing-page preview](assets/home.png) · [GitHub portfolio](https://github.com/JediPieHut)
